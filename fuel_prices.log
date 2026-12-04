@@ -3541,3 +3541,22 @@ requests.exceptions.ConnectionError: HTTPSConnectionPool(host='mem.gob.gt', port
 2026-12-03 16:11:32,447 | INFO | EIA Diésel USGC: 48 observaciones, última=2026-11-27
 2026-12-03 16:11:32,450 | INFO | Referencias internacionales actualizadas: 96 filas (2 benchmarks)
 2026-12-03 16:11:32,538 | INFO | Actualización completada. Filas: 20242 | Fuente: https://mem.gob.gt/wp-content/uploads/2026/12/Precios-Promedio-Nacionales-Diarios-2026.xlsx
+2026-12-04 21:45:28,337 | INFO | Request vía proxy Cloudflare: https://calm-dust-1c09.ssapanalistadedatos2024.workers.dev?url=https://mem.gob.gt/
+2026-12-04 21:45:28,901 | INFO | _get_mem | status=200 | bytes=182772
+2026-12-04 21:45:29,908 | INFO | Histórico existente: 20242 filas
+2026-12-04 21:45:29,908 | INFO | Request vía proxy Cloudflare: https://calm-dust-1c09.ssapanalistadedatos2024.workers.dev?url=https://mem.gob.gt/wp-json/wp/v2/pages/45428
+2026-12-04 21:45:30,252 | INFO | _get_mem | status=200 | bytes=27355
+2026-12-04 21:45:30,252 | INFO | API raw | status=200 | bytes=27355 | preview='{"id":45428,"date":"2020-11-19T13:29:42","date_gmt":"2020-11-19T13:29:42","guid":{"rendered":"https:\\/\\/mem.gob.gt\\/?page_id=45428"},"modified":"2026-12-04T15:38:57","modified_gmt":"2026-12-04T15:38:5'
+2026-12-04 21:45:30,265 | INFO | API MEM: 3 filas extraídas para fecha 2026-11-30 (tipo_cambio=Q7.663)
+2026-12-04 21:45:30,265 | INFO | Request vía proxy Cloudflare: https://calm-dust-1c09.ssapanalistadedatos2024.workers.dev?url=https://mem.gob.gt/wp-json/wp/v2/pages/45428
+2026-12-04 21:45:30,378 | INFO | _get_mem | status=200 | bytes=27355
+2026-12-04 21:45:30,381 | INFO | URL del Excel obtenida vía API: https://mem.gob.gt/wp-content/uploads/2026/12/Precios-Promedio-Nacionales-Diarios-2026.xlsx
+2026-12-04 21:45:30,381 | INFO | Descargando Excel vía proxy Cloudflare: https://calm-dust-1c09.ssapanalistadedatos2024.workers.dev?url=https://mem.gob.gt/wp-content/uploads/2026/12/Precios-Promedio-Nacionales-Diarios-2026.xlsx
+2026-12-04 21:45:33,109 | INFO | Excel MEM: 20242 filas extraídas
+2026-12-04 21:45:33,137 | INFO | CSV actualizado: 20242 filas totales (0 nuevas) | fuente Excel: https://mem.gob.gt/wp-content/uploads/2026/12/Precios-Promedio-Nacionales-Diarios-2026.xlsx
+2026-12-04 21:45:33,138 | INFO | Descargando referencia EIA XLS: https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_RGC_DPGw.xls
+2026-12-04 21:45:33,431 | INFO | EIA Gasolina USGC: 48 observaciones, última=2026-11-27
+2026-12-04 21:45:33,431 | INFO | Descargando referencia EIA XLS: https://www.eia.gov/dnav/pet/hist_xls/EER_EPD2DXL0_PF4_RGC_DPGw.xls
+2026-12-04 21:45:33,518 | INFO | EIA Diésel USGC: 48 observaciones, última=2026-11-27
+2026-12-04 21:45:33,521 | INFO | Referencias internacionales actualizadas: 96 filas (2 benchmarks)
+2026-12-04 21:45:33,625 | INFO | Actualización completada. Filas: 20242 | Fuente: https://mem.gob.gt/wp-content/uploads/2026/12/Precios-Promedio-Nacionales-Diarios-2026.xlsx
