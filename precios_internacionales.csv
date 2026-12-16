@@ -48,6 +48,7 @@ fecha,benchmark,precio_usd_gal
 2026-11-20,Diésel USGC,3.94
 2026-11-27,Diésel USGC,3.641
 2026-12-04,Diésel USGC,3.527
+2026-12-11,Diésel USGC,3.181
 2026-01-02,Gasolina USGC,1.809
 2026-01-09,Gasolina USGC,1.966
 2026-01-16,Gasolina USGC,2.042
@@ -97,3 +98,4 @@ fecha,benchmark,precio_usd_gal
 2026-11-20,Gasolina USGC,2.459
 2026-11-27,Gasolina USGC,2.423
 2026-12-04,Gasolina USGC,2.493
+2026-12-11,Gasolina USGC,2.436
