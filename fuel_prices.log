@@ -3864,3 +3864,22 @@ requests.exceptions.ConnectionError: HTTPSConnectionPool(host='mem.gob.gt', port
 2026-12-20 18:05:13,472 | WARNING | No se pudo actualizar Diésel USGC desde EIA: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/EER_EPD2DXL0_PF4_RGC_DPGw.xls
 2026-12-20 18:05:13,473 | WARNING | EIA no disponible; se conserva precios_internacionales.csv existente.
 2026-12-20 18:05:13,586 | INFO | Actualización completada. Filas: 20275 | Fuente: https://mem.gob.gt/wp-content/uploads/2026/12/Precios-Promedio-Nacionales-Diarios-2026-1.xlsx
+2026-12-21 21:54:28,445 | INFO | Request vía proxy Cloudflare: https://calm-dust-1c09.ssapanalistadedatos2024.workers.dev?url=https://mem.gob.gt/
+2026-12-21 21:54:29,434 | INFO | _get_mem | status=200 | bytes=182772
+2026-12-21 21:54:30,443 | INFO | Histórico existente: 20275 filas
+2026-12-21 21:54:30,443 | INFO | Request vía proxy Cloudflare: https://calm-dust-1c09.ssapanalistadedatos2024.workers.dev?url=https://mem.gob.gt/wp-json/wp/v2/pages/45428
+2026-12-21 21:54:30,990 | INFO | _get_mem | status=200 | bytes=27367
+2026-12-21 21:54:30,990 | INFO | API raw | status=200 | bytes=27367 | preview='{"id":45428,"date":"2020-11-19T13:29:42","date_gmt":"2020-11-19T13:29:42","guid":{"rendered":"https:\\/\\/mem.gob.gt\\/?page_id=45428"},"modified":"2026-12-21T19:57:36","modified_gmt":"2026-12-21T19:57:3'
+2026-12-21 21:54:31,008 | INFO | API MEM: 3 filas extraídas para fecha 2026-12-14 (tipo_cambio=Q7.663)
+2026-12-21 21:54:31,008 | INFO | Request vía proxy Cloudflare: https://calm-dust-1c09.ssapanalistadedatos2024.workers.dev?url=https://mem.gob.gt/wp-json/wp/v2/pages/45428
+2026-12-21 21:54:31,107 | INFO | _get_mem | status=200 | bytes=27367
+2026-12-21 21:54:31,111 | INFO | URL del Excel obtenida vía API: https://mem.gob.gt/wp-content/uploads/2026/12/Precios-Promedio-Nacionales-Diarios-2026-1.xlsx
+2026-12-21 21:54:31,111 | INFO | Descargando Excel vía proxy Cloudflare: https://calm-dust-1c09.ssapanalistadedatos2024.workers.dev?url=https://mem.gob.gt/wp-content/uploads/2026/12/Precios-Promedio-Nacionales-Diarios-2026-1.xlsx
+2026-12-21 21:54:31,616 | INFO | Excel MEM: 20272 filas extraídas
+2026-12-21 21:54:31,659 | INFO | CSV actualizado: 20275 filas totales (0 nuevas) | fuente Excel: https://mem.gob.gt/wp-content/uploads/2026/12/Precios-Promedio-Nacionales-Diarios-2026-1.xlsx
+2026-12-21 21:54:31,661 | INFO | Descargando referencia EIA XLS: https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_RGC_DPGw.xls
+2026-12-21 21:54:31,899 | WARNING | No se pudo actualizar Gasolina USGC desde EIA: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_RGC_DPGw.xls
+2026-12-21 21:54:31,900 | INFO | Descargando referencia EIA XLS: https://www.eia.gov/dnav/pet/hist_xls/EER_EPD2DXL0_PF4_RGC_DPGw.xls
+2026-12-21 21:54:31,989 | WARNING | No se pudo actualizar Diésel USGC desde EIA: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/EER_EPD2DXL0_PF4_RGC_DPGw.xls
+2026-12-21 21:54:31,990 | WARNING | EIA no disponible; se conserva precios_internacionales.csv existente.
+2026-12-21 21:54:32,090 | INFO | Actualización completada. Filas: 20275 | Fuente: https://mem.gob.gt/wp-content/uploads/2026/12/Precios-Promedio-Nacionales-Diarios-2026-1.xlsx
